@@ -23,7 +23,7 @@
     "@angular/service-worker": "^21.2.26",
     "@countrystatecity/countries-browser": "^3.0.1",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.1.0",
+    "@vercel/speed-insights": "^2.1.1",
     "flag-icons": "^7.6.0",
     "globe.gl": "^2.46.2",
     "rxjs": "~7.8.0",
@@ -31,8 +31,8 @@
     "tslib": "^2.9.1"
   },
   "devDependencies": {
-    "@angular/build": "^21.2.30",
-    "@angular/cli": "^21.2.30",
+    "@angular/build": "^21.2.31",
+    "@angular/cli": "^21.2.31",
     "@angular/compiler-cli": "^21.2.26",
     "@types/three": "^0.187.0",
     "jsdom": "^31.0.1",
